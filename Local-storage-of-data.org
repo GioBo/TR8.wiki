@@ -1,5 +1,6 @@
-A new function will take place of the old one in charge of downloading
+ 
+ A new function will take place of the old one in charge of downloading
 LEDA files; in the coming releases, users will just have to download
-LEDA data once running ~local_storage()~. No user interaction is
-required any more (to select the destination folder) thanks to the new
-[[https://github.com/hadley/rappdirs][rappdirs]] package.
+LEDA data only once running ~local_storage()~. No user interaction is
+required any more (to select the destination folder) thanks to the
+great new [[https://github.com/hadley/rappdirs][rappdirs]] package.
