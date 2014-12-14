@@ -1,0 +1,13 @@
+* Variables coding
+
+  Following the example reported in Bernhardt-Römermann et al,
+  2008[fn:1], categorical variables with more than one values could be
+  coded as dummy variables.
+
+
+* Footnotes
+
+[fn:1] Bernhardt‐Römermann, Markus, et al. "On the identification of
+the most suitable traits for plant functional trait analyses." Oikos
+117.10 (2008): 1533-1541.  
+ 
